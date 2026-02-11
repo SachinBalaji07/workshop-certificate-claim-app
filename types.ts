@@ -1,0 +1,1 @@
+// Simplified - no longer using separate types file
